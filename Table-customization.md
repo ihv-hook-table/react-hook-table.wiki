@@ -50,7 +50,7 @@ type DataType = {
 ```
 
 In order to show price object inside table cell, we have three options.
-- Use separate columns with `accessor="price.amount"` and `accessor="price.currency"`.
+- Use separate columns with nested accessor.
 
 ```js
 <Table>
