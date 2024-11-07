@@ -1,4 +1,4 @@
-Easiest way to use the hook-table with custom components and format functions is to create a wrapper hook and provide the custom components and format functions as arguments to the hook-table.
+Easiest way to use the hook-table with custom components and format functions is to create a reusable wrapper hook and provide the custom components and format functions as arguments to the hook-table.
 
 ```js
 type FormatProps = {
