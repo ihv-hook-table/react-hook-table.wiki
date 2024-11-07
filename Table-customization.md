@@ -49,9 +49,23 @@ type DataType = {
 }
 ```
 
-In order to show price object inside table cell, we have to options.
+In order to show price object inside table cell, we have three options.
 - Use separate columns with `accessor="price.amount"` and `accessor="price.currency"`.
-- Or use `accessor="price"` and a format function that normalizes the object to a string to be displayed inside the table cell.
+
+```js
+<Column accessor="price.amount" />
+<Column accessor="price.currency" />
+```
+
+- Use Column return function to access row data and process it.
+
+```js
+<Column>
+  {({price}) => }
+</Column>
+```
+
+- Or set up a format function that normalizes the object, received with accessor="price", to a string to be displayed inside the table cell.
 
 ```js
 const { Column, Table } = useTable<DataType>({
