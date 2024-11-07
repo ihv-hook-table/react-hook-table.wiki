@@ -1,4 +1,4 @@
-## How to use
+
 
 To use the table component in your project, follow these steps:
 
