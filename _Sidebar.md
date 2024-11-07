@@ -1,3 +1,4 @@
 - **[Home](https://github.com/ihv-hook-table/react-hook-table/wiki)**
 - **[Quickstart](https://github.com/ihv-hook-table/react-hook-table/wiki/Quickstart)**
 - **[Props](https://github.com/ihv-hook-table/react-hook-table/wiki/Props)**
+- **[Table customization](https://github.com/ihv-hook-table/react-hook-table/wiki/Table-customization)**
