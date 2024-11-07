@@ -32,3 +32,30 @@ export const useTable = <T extends TableRecord = TableRecord>() => {
   return tableComponents;
 };
 ```
+
+## Format functions
+
+Data that the format function receives depends on what accessor is used in the column.
+
+Lets say that we have data type like this.
+```js
+type MoneyType = {
+  amount: number;
+  currency: string;
+}
+
+type DataType = {
+  price: MoneyType
+}
+
+const { Column, Table } = useTable<DataType>({
+  money: (price: MoneyType) => `${price.amount} ${price.currency}`
+})
+
+return (
+  <Table data={data}>
+    <Column accessor="price" format="money" />
+  </Table>
+)
+
+```
