@@ -53,15 +53,17 @@ In order to show price object inside table cell, we have three options.
 - Use separate columns with `accessor="price.amount"` and `accessor="price.currency"`.
 
 ```js
-<Column accessor="price.amount" />
-<Column accessor="price.currency" />
+<Table>
+ <Column accessor="price.amount" />
+ <Column accessor="price.currency" />
+</Table>
 ```
 
 - Use Column return function to access row data and process it.
 
 ```js
 <Column>
-  {({price}) => }
+  {({price}) => `${price.amount} ${price.currency}`}
 </Column>
 ```
 
