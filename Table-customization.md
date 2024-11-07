@@ -1,6 +1,17 @@
 Easiest way to use the hook-table with custom components and format functions is to create a reusable wrapper hook and provide the custom components and format functions as arguments to the hook-table.
 
 ```js
+import {
+  Expander,
+  Table,
+  TableHeader,
+  TableHead,
+  TableRow,
+  TableBody,
+  TableData,
+  Value
+} form './my-custom-components';
+
 type FormatProps = {
   money: (money: MoneyType) => string;
   date: (date: string) => string;
