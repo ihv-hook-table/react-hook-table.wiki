@@ -7,3 +7,6 @@ The project is still under development, but most of the basic functionality shou
 **[CodeSandbox demo](https://codesandbox.io/p/sandbox/react-hook-table-nsvy5y)**
 
 ## QuickLinks
+- **[Home](https://github.com/ihv-hook-table/react-hook-table/wiki)**
+- **[Quickstart](https://github.com/ihv-hook-table/react-hook-table/wiki/Quickstart)**
+- **[Props](https://github.com/ihv-hook-table/react-hook-table/wiki/Props)**
