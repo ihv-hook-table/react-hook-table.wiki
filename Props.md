@@ -29,3 +29,4 @@ if expander=true then defaultExpanded can be used to define default expanded row
 
 - `footer: string | FooterProps`  
 !!! WIP - Can be used to render the table footer. (!!! Feature is still in development; use at your own risk).
+footer can be just string or if more control is needed an object of Footer props that contains `value`, `alignment` (overrides column alignment) and `colspan`.
