@@ -23,6 +23,8 @@ type FormatProps = {
 // Reusable wrapper hook to provide format functions and custom components
 
 export const useTable = <T extends TableRecord = TableRecord>() => {
+  const {t} = useTranslation(); // react-i18next translation function
+
   const tableComponents = useHookTable<T, FormatProps>({
     formatFunctions: {
       money: formatMoney,
@@ -30,7 +32,7 @@ export const useTable = <T extends TableRecord = TableRecord>() => {
       dateTime: formatDateTimeFromISOString,
       boolean: formatBoolean,
     },
-    translate,
+    translate: t,
     components: {
       Expander,
       Table,
