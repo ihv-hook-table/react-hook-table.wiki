@@ -1,6 +1,7 @@
 Easiest way to use the hook-table with custom components and format functions is to create a reusable wrapper hook and provide the custom components and format functions as arguments to the hook-table. 
 
 ```js
+import { useTable as useHookTable, TableRecord } from '@ihv/react-hook-table';
 import {
   Expander,
   Table,
