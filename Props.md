@@ -22,11 +22,10 @@ Column alignment.
 Specifies the width of the column as a percentage.
 
 - `expander: (boolean)`  
-!!! WIP - Renders a column with a button to expand a subrow with additional content. (!!! Feature is still in development; use at your own risk. The goal is to allow multiple expanders to show different content. Currently, it works with only one expander column).
+Renders a column with a button to expand a subrow with additional content. (!!! Feature is still in development; use at your own risk. The goal is to allow multiple expanders to show different content. Currently, it works with only one expander column).
 
 - `defaultExpanded: (rowData) => boolean`
 if expander=true then defaultExpanded can be used to define default expanded row(s).
 
 - `footer: string | FooterProps`  
-!!! WIP - Can be used to render the table footer. (!!! Feature is still in development; use at your own risk).
-footer can be just string or if more control is needed an object of Footer props that contains `value`, `alignment` (overrides column alignment) and `colspan`.
+Footer can be just string or if more control is needed an object of Footer props that contains `value`, `alignment` (overrides column alignment) and `colspan`.
