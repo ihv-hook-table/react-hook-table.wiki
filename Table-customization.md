@@ -84,7 +84,9 @@ In order to show price object inside table cell, we have three options.
 
 ```js
 const { Column, Table } = useTable<DataType>({
-  money: (price: MoneyType) => `${price.amount} ${price.currency}`
+  formatFunctions: {
+    money: (price: MoneyType) => `${price.amount} ${price.currency}`
+  }
 })
 
 return (
