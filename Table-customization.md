@@ -83,7 +83,11 @@ In order to show price object inside table cell, we have three options.
 - Or set up a format function that normalizes the object, received with accessor="price", to a string to be displayed inside the table cell.
 
 ```js
-const { Column, Table } = useTable<DataType>({
+type FormatProps = {
+  money: (money: MoneyType) => string;
+};
+
+const { Column, Table } = useTable<DataType, FormatProps>({
   formatFunctions: {
     money: (price: MoneyType) => `${price.amount} ${price.currency}`
   }
