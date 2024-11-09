@@ -43,8 +43,10 @@ type FormatProps = {
 // Format functions can be passed into useTable to format table values
 
 const { Table, Column } = useTable<DataType, FormatProps>({
-  date: (date) => formatDate(date),
-  money: (money) => formatMoney(money),
+  formatFunctions: {
+    date: (date) => formatDate(date),
+    money: (money) => formatMoney(money),
+  },
   translate: (string) => translateFunction(string),
 });
 
