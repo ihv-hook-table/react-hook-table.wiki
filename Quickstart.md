@@ -51,6 +51,12 @@ const { Table, Column } = useTable<DataType, FormatProps>({
 });
 
 <Table data={data}>
+  <Column
+    expandable
+    defaultExpanded={({ id }) => ['ID-2', 'ID-4'].includes(id)}
+  >
+    Expandable row content
+  </Column>
   <Column accessor={['name', 'birthday']} format={[undefined, 'date']} />
   <Column accessor="age" header="Age" />
   <Column accessor="city" header="City" alignment="right" />
