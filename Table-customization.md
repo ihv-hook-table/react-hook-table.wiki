@@ -20,8 +20,6 @@ type FormatProps = {
   boolean: (value: boolean) => string;
 };
 
-// Reusable wrapper hook to provide format functions and custom components
-
 export const useTable = <T extends TableRecord = TableRecord>() => {
   const {t} = useTranslation(); // react-i18next translation function
 
