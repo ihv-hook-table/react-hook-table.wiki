@@ -21,7 +21,7 @@ type FormatProps = {
 };
 
 export const useTable = <T extends TableRecord = TableRecord>() => {
-  const {t} = useTranslation(); // react-i18next translation function
+  const {t} = useTranslation();
 
   const tableComponents = useHookTable<T, FormatProps>({
     formatFunctions: {
