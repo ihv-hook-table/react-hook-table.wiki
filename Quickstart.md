@@ -55,7 +55,7 @@ const { Table, Column } = useTable<DataType, FormatProps>({
     expandable
     defaultExpanded={({ id }) => ['ID-2', 'ID-4'].includes(id)}
   >
-    Expandable row content
+    {({ additionalData }) => <Subtable data={additionalData} />}
   </Column>
   <Column accessor={['name', 'birthday']} format={[undefined, 'date']} />
   <Column accessor="age" header="Age" />
@@ -66,9 +66,6 @@ const { Table, Column } = useTable<DataType, FormatProps>({
   </Column>
   <Column>
     {(row) => ...do something custom with row data}
-  </Column>
-  <Column expander>
-    {({ additionalData }) => <Subtable data={additionalData} />}
   </Column>
 </Table>
 ```
