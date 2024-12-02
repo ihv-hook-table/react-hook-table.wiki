@@ -5,6 +5,7 @@ The project was initiated with the goal of developing a straightforward and easy
 The project is still under development, but most of the basic functionality should remain unchanged.
 
 **[CodeSandbox demo](https://codesandbox.io/p/sandbox/react-hook-table-nsvy5y)**
+**[StackBlitz demo with shadcn/ui](https://stackblitz.com/edit/react-hook-table-with-shadcn-ui?file=src%2Fpages%2Fexample%2Fexample.tsx)**
 
 ## QuickLinks
 - **[Quickstart](https://github.com/ihv-hook-table/react-hook-table/wiki/Quickstart)**
