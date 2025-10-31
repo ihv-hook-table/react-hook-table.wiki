@@ -1,4 +1,6 @@
 
+!NB - documentation is very outdated - I'm still maintaining/adding funtionality to this project, but since this is not my everyday job I just have to cut corners sometimes.
+
 
 To use the table component in your project, follow these steps:
 
